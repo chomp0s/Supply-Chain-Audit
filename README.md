@@ -18,3 +18,10 @@ The objective was to perform a Software Composition Analysis (SCA) to identify k
 *   **Frontend:** 19 vulnerabilities found (1 Critical, 3 High).
 *   **Critical Outdated Components:** `jsonwebtoken` (Auth Bypass), `crypto-js` (Weak Cryptography), `marsdb` (Command Injection).
 *   **Supply Chain Risks (Transitive):** `ws` (DoS via `ethers`) and `cross-spawn` (CI/CD Injection).
+
+## 📂 Documentation & Raw Data
+
+To view the full details of the assessment, please refer to the following files:
+
+*   📄 **[Full Audit Report (PDF)](./Audit_report.pdf)** — Read this for detailed analysis, screenshots, comprehensive CVE descriptions, and remediation steps.
+*   📊 **[Raw Audit Logs (JSON)](./logs)** — Browse this folder to view the raw `npm audit` JSON data for both the Backend and Frontend environments.
